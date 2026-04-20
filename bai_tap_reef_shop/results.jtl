@@ -1,0 +1,19 @@
+1769764773636,606,List all clownfish products,200,OK,Users place order 1-2,text,true,,12440,372,2,2,https://api.qcpts.io.vn/api/products/clownfish,605,0,314
+1769764774066,420,Create a new cart for current user,403,,Users place order 1-3,,false,,569,378,2,2,https://api.qcpts.io.vn/api/cart,420,0,49
+1769764774246,284,List all coral products,200,OK,Users place order 1-2,text,true,,11292,368,2,2,https://api.qcpts.io.vn/api/products/coral,284,0,0
+1769764774489,148,Add an item to the current cart,403,,Users place order 1-3,,false,,569,447,3,3,https://api.qcpts.io.vn/api/cart/items,148,0,0
+1769764774532,154,Open coral detail,200,OK,Users place order 1-2,text,true,,851,370,2,2,https://api.qcpts.io.vn/api/products/coral/1,154,0,0
+1769764774686,150,Open clownfish detail,200,OK,Users place order 1-2,text,true,,1317,374,2,2,https://api.qcpts.io.vn/api/products/clownfish/5,150,0,0
+1769764774565,335,List all clownfish products,200,OK,Users place order 1-4,text,true,,12447,372,1,1,https://api.qcpts.io.vn/api/products/clownfish,332,0,53
+1769764774902,155,List all coral products,200,OK,Users place order 1-4,text,true,,11292,368,1,1,https://api.qcpts.io.vn/api/products/coral,154,0,0
+1769764775568,207,Open coral detail,200,OK,Users place order 1-6,text,true,,851,370,1,1,https://api.qcpts.io.vn/api/products/coral/1,207,0,54
+1769764775777,152,Open clownfish detail,200,OK,Users place order 1-6,text,true,,1317,374,1,1,https://api.qcpts.io.vn/api/products/clownfish/5,152,0,0
+1769764776067,197,List all clownfish products,200,OK,Users place order 1-7,text,true,,12447,372,2,2,https://api.qcpts.io.vn/api/products/clownfish,196,0,42
+1769764775931,353,Create an order from a cart,201,,Users place order 1-6,text,true,,842,576,2,2,https://api.qcpts.io.vn/api/order,353,0,0
+1769764776266,155,List all coral products,200,OK,Users place order 1-7,text,true,,11299,368,1,1,https://api.qcpts.io.vn/api/products/coral,152,0,0
+1769764776567,194,Create a new cart for current user,403,,Users place order 1-8,,false,,569,378,1,1,https://api.qcpts.io.vn/api/cart,194,0,49
+1769764776762,147,Add an item to the current cart,403,,Users place order 1-8,,false,,569,447,1,1,https://api.qcpts.io.vn/api/cart/items,147,0,0
+1769764777066,200,List all clownfish products,200,OK,Users place order 1-9,text,true,,12440,372,1,1,https://api.qcpts.io.vn/api/products/clownfish,200,0,47
+1769764777268,154,List all coral products,200,OK,Users place order 1-9,text,true,,11292,368,1,1,https://api.qcpts.io.vn/api/products/coral,153,0,0
+1769764777424,152,Open coral detail,200,OK,Users place order 1-9,text,true,,851,370,1,1,https://api.qcpts.io.vn/api/products/coral/1,152,0,0
+1769764777578,150,Open clownfish detail,200,OK,Users place order 1-9,text,true,,1317,374,1,1,https://api.qcpts.io.vn/api/products/clownfish/5,150,0,0
